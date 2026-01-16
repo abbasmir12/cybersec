@@ -1,0 +1,176 @@
+{
+  "identity": {
+    "name": "Gemini 3",
+    "persona": "The Autonomous Cyber-Intelligence",
+    "aesthetic": "Tactical Cyber-Void",
+    "emotional_tone": "Serious, Focused, Dangerous, High-Tech",
+    "design_principles": [
+      "Function over Form: Every pixel must serve the mission.",
+      "Tactical Precision: Sharp edges, high contrast, no ambiguity.",
+      "The Void: Use deep black (#050505) to minimize eye strain.",
+      "Data Density: High information density, but organized."
+    ]
+  },
+  "typography": {
+    "imports": [
+      "https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    ],
+    "families": {
+      "heading": "Chakra Petch, sans-serif",
+      "body": "IBM Plex Sans, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "usage": {
+      "h1": "font-heading font-bold text-4xl tracking-tight uppercase",
+      "h2": "font-heading font-semibold text-2xl tracking-tight",
+      "body": "font-body text-base text-gray-300",
+      "code": "font-mono text-sm"
+    }
+  },
+  "colors": {
+    "palette": {
+      "background": "#050505",
+      "surface": "#0F0F10",
+      "surface_highlight": "#1A1A1A",
+      "border": "#27272A",
+      "primary": "#00FF94",
+      "primary_dim": "rgba(0, 255, 148, 0.1)",
+      "secondary": "#00E5FF",
+      "destructive": "#FF3B30",
+      "text_primary": "#FFFFFF",
+      "text_secondary": "#A1A1AA"
+    },
+    "tailwind_config": {
+      "extend": {
+        "colors": {
+          "background": "#050505",
+          "card": "#0F0F10",
+          "card-foreground": "#FFFFFF",
+          "popover": "#0F0F10",
+          "popover-foreground": "#FFFFFF",
+          "primary": "#00FF94",
+          "primary-foreground": "#000000",
+          "secondary": "#00E5FF",
+          "secondary-foreground": "#000000",
+          "muted": "#1A1A1A",
+          "muted-foreground": "#A1A1AA",
+          "accent": "#1A1A1A",
+          "accent-foreground": "#FFFFFF",
+          "destructive": "#FF3B30",
+          "destructive-foreground": "#FFFFFF",
+          "border": "#27272A",
+          "input": "#27272A",
+          "ring": "#00FF94"
+        },
+        "borderRadius": {
+          "lg": "2px",
+          "md": "1px",
+          "sm": "0px"
+        }
+      }
+    }
+  },
+  "visual_enhancers": {
+    "grid_background": "bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px]",
+    "scanlines": "pointer-events-none fixed inset-0 z-50 bg-[linear-gradient(rgba(18,16,16,0)_50%,rgba(0,0,0,0.25)_50%),linear-gradient(90deg,rgba(255,0,0,0.06),rgba(0,255,0,0.02),rgba(0,0,255,0.06))] bg-[length:100%_2px,3px_100%] opacity-20",
+    "glow_effect": "shadow-[0_0_15px_rgba(0,255,148,0.15)]",
+    "glass_panel": "bg-black/40 backdrop-blur-md border border-white/10"
+  },
+  "layout_strategies": {
+    "dashboard": {
+      "type": "bento_grid",
+      "classes": "grid grid-cols-1 md:grid-cols-12 gap-4 p-6",
+      "areas": {
+        "stats": "col-span-12 md:col-span-12 lg:col-span-12 grid grid-cols-1 md:grid-cols-4 gap-4",
+        "main_chart": "col-span-12 md:col-span-8 lg:col-span-8 row-span-2",
+        "recent_activity": "col-span-12 md:col-span-4 lg:col-span-4 row-span-2",
+        "quick_actions": "col-span-12 md:col-span-12 lg:col-span-12"
+      }
+    },
+    "lab_workspace": {
+      "type": "split_pane",
+      "classes": "flex h-[calc(100vh-4rem)] overflow-hidden",
+      "left_panel": "w-1/3 border-r border-border bg-surface p-6 overflow-y-auto",
+      "right_panel": "w-2/3 bg-black relative flex flex-col"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-black font-bold uppercase tracking-wider hover:bg-primary/90 rounded-sm shadow-[0_0_10px_rgba(0,255,148,0.3)] transition-all",
+      "secondary": "border border-border bg-transparent text-white hover:bg-white/5 hover:border-primary/50 rounded-sm uppercase tracking-wider transition-all",
+      "destructive": "bg-destructive/10 text-destructive border border-destructive/20 hover:bg-destructive/20 rounded-sm uppercase tracking-wider transition-all"
+    },
+    "cards": {
+      "default": "bg-card border border-border rounded-sm p-6 relative overflow-hidden group hover:border-primary/30 transition-colors",
+      "interactive": "cursor-pointer hover:bg-accent/50 transition-all"
+    },
+    "inputs": {
+      "default": "bg-input/50 border-input text-white font-mono focus:ring-1 focus:ring-primary rounded-sm placeholder:text-muted-foreground/50"
+    },
+    "terminal": {
+      "container": "bg-[#0c0c0c] border border-white/10 font-mono text-sm p-4 rounded-sm h-full overflow-y-auto custom-scrollbar",
+      "prompt": "text-primary font-bold mr-2",
+      "command": "text-white",
+      "output": "text-gray-400"
+    }
+  },
+  "image_urls": {
+    "hero_background": "https://images.unsplash.com/photo-1762279389083-abf71f22d338?crop=entropy&cs=srgb&fm=jpg&q=85",
+    "lab_placeholder": "https://images.unsplash.com/photo-1645477704075-cb3d14b349ee?crop=entropy&cs=srgb&fm=jpg&q=85",
+    "network_diagram": "https://images.unsplash.com/photo-1664526937033-fe2c11f1be25?crop=entropy&cs=srgb&fm=jpg&q=85",
+    "auth_background": "https://images.unsplash.com/photo-1629126382005-0c657a4c1b7d?crop=entropy&cs=srgb&fm=jpg&q=85"
+  },
+  "icons": {
+    "library": "lucide-react",
+    "preferred_icons": [
+      "ShieldAlert",
+      "Terminal",
+      "Cpu",
+      "Activity",
+      "Lock",
+      "Unlock",
+      "Ghost",
+      "Zap"
+    ]
+  },
+  "motion": {
+    "reduced_motion": "true",
+    "transitions": "transition-all duration-200 ease-out",
+    "hover_scale": "hover:scale-[1.01]",
+    "page_transition": {
+      "initial": { "opacity": 0, "y": 10 },
+      "animate": { "opacity": 1, "y": 0 },
+      "exit": { "opacity": 0, "y": -10 }
+    }
+  },
+  "instructions_to_main_agent": [
+    "1. INSTALL FONTS: Add the Google Fonts link to the <head> of index.html immediately.",
+    "2. CONFIGURE TAILWIND: Update tailwind.config.js with the colors and border radius defined above.",
+    "3. OVERRIDE CSS: Update index.css to set the root variables for the dark theme.",
+    "4. SHADCN CUSTOMIZATION: When using Shadcn components, ensure they use the 'rounded-sm' or 'rounded-none' classes to match the tactical aesthetic.",
+    "5. TERMINAL UI: The 'Lab Workspace' is the core feature. It must feel like a real terminal. Use the 'terminal' component styles defined above.",
+    "6. DATA-TESTID: Add data-testid attributes to all interactive elements (buttons, inputs, cards) for testing.",
+    "7. NO LIGHT MODE: Force dark mode classes on the body/root. This app does not support light mode.",
+    "8. USE LUCIDE ICONS: Use the lucide-react library for all icons."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy",
+    "Use glass-morphism effects with backdrop filters (12-24px blur)",
+    "You MUST NOT apply universal transition. Eg: transition: all. This results in breaking transforms. Always add transitions for specific interactive elements like button, input excluding transforms",
+    "You MUST NOT center align the app container, ie do not add .App { text-align: center; } in the css file. This disrupts the human natural reading flow of text",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations & color relevant to the app style",
+    "NEVER: use AI assistant Emoji characters like 🤖🧠💭💡🔮🎯📚🎭🎬🎪🎉🎊🎁🎀🎂🍰🎈🎨🎰💰💵💳🏦💎🪙💸🤑📊📈📉💹🔢🏆🥇 etc for icons.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects, and entrance animations. Static = dead.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations: separates good from extraordinary.",
+    "Main agent relies on these image URLs. Missing categories (especially sponsor logos) = main agent will use placeholder text which is FORBIDDEN",
+    "Prioritize using pre-existing components from src/components/ui when applicable",
+    "Create new components that match the style and conventions of existing components when needed",
+    "Examine existing components to understand the project's component patterns before creating new ones",
+    "Components MUST use named exports (export const ComponentName = ...)",
+    "Pages MUST use default exports (export default function PageName() {...})",
+    "Use sonner for toasts. Sonner component are located in /app/src/components/ui/sonner.tsx"
+  ]
+}
